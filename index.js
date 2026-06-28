@@ -10,7 +10,7 @@ const client = new Client({
 
 const WATCH_CHANNEL_ID  = "1342895320006262809";
 const NOTIFY_CHANNEL_ID = "1374133668192456804";
-const BOT_TOKEN         = "process.env.DISCORD_TOKEN";
+const BOT_TOKEN = process.env.DISCORD_TOKEN;
 
 client.once("ready", () => {
   console.log(`Bot is online as ${client.user.tag}`);
